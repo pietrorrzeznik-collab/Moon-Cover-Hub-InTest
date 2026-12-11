@@ -45,7 +45,8 @@ local SG = Instance.new("ScreenGui")
 SG.Name = "MoonblanketGui_Protected"
 SG.ResetOnSpawn = false
 pcall(function() if syn and syn.protect_gui then syn.protect_gui(SG) end end)
-n\
+
+
 SG.Parent = parentUI
 local MainFrame = Instance.new("Frame", SG)
 MainFrame.Size = UDim2.fromOffset(500, 320)
@@ -141,7 +142,8 @@ for i = 1, 80 do
         end
 
     end)
-n\
+
+
 end
 
 local CenterFrame = Instance.new("Frame")
@@ -320,7 +322,8 @@ fadeBg.Completed:Connect(function()
     MainFrame.Visible = true
 
 end)
-n\
+
+
 Instance.new("UICorner", MainFrame).CornerRadius = UDim.new(0, 10)
 local st = Instance.new("UIStroke", MainFrame)
 st.Thickness = 1.5
@@ -745,3 +748,4 @@ FlingEmExecucao = false end)
 )
 avisoHub("Hub Inicializado com Sucesso!")
 avisoHub("Aproveite o Hub!")
+avisoHub("Caso você esteja no PC algumas funções não funcionaram.")
